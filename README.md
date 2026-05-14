@@ -1,5 +1,3 @@
-# louis
-
 # 🕵️ Neural Detectives — Noir Deductions
 
 > *A voice-driven, AI-powered murder mystery deduction game built for the Google Hackathon 2026.*
