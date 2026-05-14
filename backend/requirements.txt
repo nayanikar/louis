@@ -1,0 +1,25 @@
+# Neural Detectives — Backend Dependencies
+# Python 3.12+ required (3.14 supported)
+
+# Web framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+websockets>=12.0
+
+# Google AI / Vertex AI
+google-genai>=1.0.0
+google-cloud-aiplatform>=1.60.0
+google-auth>=2.30.0
+google-cloud-texttospeech>=2.17.0
+
+# Database
+motor>=3.4.0          # async MongoDB driver
+pymongo>=4.7.0
+
+# HTTP client (for LRO polling)
+requests>=2.32.0
+httpx>=0.27.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.7.0
